@@ -1,0 +1,1 @@
+Core JHOVE errors that are errors that aren't associated with a specific format module.
