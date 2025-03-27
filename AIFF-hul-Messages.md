@@ -131,3 +131,21 @@ Needs review
 ### Remediation
 Needs review
 
+
+## AIFF-HUL-8
+
+### Message
+> Unexpected EOF
+
+### Details
+This will usually be raised when the number of bytes declared in the `FORM` chunk exceeds the actual number of bytes remaining in the file.
+
+* Type: ErrorMessage
+* [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20AIFF_HUL_8&type=code)
+* Examples: Needed
+
+### Impact
+Needs review
+
+### Remediation
+Needs review
