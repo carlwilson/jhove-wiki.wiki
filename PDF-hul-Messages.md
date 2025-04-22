@@ -3906,30 +3906,13 @@ NEEDS REVIEW
 
 ### Message
 > Object number exceeds the number of objects reported in the trailer Size entry
+> PDF-HUL-165-SUB: Object number {0} + 1 is greater than trailer.Size {1}
 
 ### Details
 NEEDS REVIEW
 
 * Type: Error Message
 * Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_165&type=code)
-* Examples: NEEDS REVIEW
-
-### Impact
-NEEDS REVIEW
-
-### Remediation
-NEEDS REVIEW
-
-## PDF-HUL-165-SUB
-
-### Message
-> Object number {0} + 1 is greater than trailer.Size {1}
-
-### Details
-NEEDS REVIEW
-
-* Type: Error Message
-* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_165_SUB&type=code)
 * Examples: NEEDS REVIEW
 
 ### Impact
