@@ -55,3 +55,45 @@ Needs review
 ### Remediation
 Needs review
 
+
+## XML-HUL-4
+
+### Message
+> Not able to determine end-of-line type.
+
+### Details
+
+JHOVE could not determine the line end markers used by the file. JHOVE checks for three possibilities:
+* CF/LF carriage return and line feed combined
+* CR a singe carriage return
+* LF a single line feed
+If one of these can't be detected this message is returned.
+
+* Type: InfoMessage
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20XML_HUL_4&type=code)
+* Examples: Needed
+
+### Impact
+Needs review
+
+### Remediation
+Needs review
+
+
+## XML-HUL-5
+
+### Message
+> LexicalHandler interface is not supported by your XML implementation. This may result in some properties not being reported.
+
+### Details
+Needs review
+
+* Type: InfoMessage
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20XML_HUL_5&type=code)
+* Examples: Needed
+
+### Impact
+Needs review
+
+### Remediation
+Needs review
