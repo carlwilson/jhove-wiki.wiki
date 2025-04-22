@@ -97,3 +97,21 @@ Needs review
 
 ### Remediation
 Needs review
+
+## XML-HUL-6
+
+### Message
+> DeclHandler interface is not supported by your XML implementation. This may result in some properties not being reported.
+
+### Details
+Needs review
+
+* Type: InfoMessage
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20XML_HUL_6&type=code)
+* Examples: Needed
+
+### Impact
+Needs review
+
+### Remediation
+Needs review
