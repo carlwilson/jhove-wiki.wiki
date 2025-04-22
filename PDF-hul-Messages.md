@@ -3906,7 +3906,7 @@ NEEDS REVIEW
 
 ### Message
 > Object number exceeds the number of objects reported in the trailer Size entry
-> PDF-HUL-165-SUB: Object number {0} + 1 is greater than trailer.Size {1}
+> Object number {0} + 1 is greater than trailer.Size {1}
 
 ### Details
 NEEDS REVIEW
