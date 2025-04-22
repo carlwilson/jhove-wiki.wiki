@@ -1273,3 +1273,92 @@ Needs review
 ### Remediation
 Needs review
 
+## TIFF-HUL-67
+
+### Message
+> File is too short
+
+### Details
+Needs Review
+
+* Type: ErrorMessage
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20TIFF_HUL_67&type=code)
+* Examples: Needs Review
+
+### Impact
+Needs review
+
+### Remediation
+Needs review
+
+## TIFF-HUL-68
+
+### Message
+> Unexpected Exception: {0}
+
+### Details
+Needs Review
+
+* Type: ErrorMessage
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20TIFF_HUL_68&type=code)
+* Examples: Needs Review
+
+### Impact
+Needs review
+
+### Remediation
+Needs review
+
+## TIFF-HUL-69
+
+### Message
+> Unexpected Exception: {0}
+
+### Details
+Needs Review
+
+* Type: ErrorMessage
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20TIFF_HUL_69&type=code)
+* Examples: Needs Review
+
+### Impact
+Needs review
+
+### Remediation
+Needs review
+
+## TIFF-HUL-70
+
+### Message
+> Embedded Exif block is too short
+
+### Details
+Needs Review
+
+* Type: ErrorMessage
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20TIFF_HUL_70&type=code)
+* Examples: Needs Review
+
+### Impact
+Needs review
+
+### Remediation
+Needs review
+
+## TIFF-HUL-71
+
+### Message
+> Bad ICCProfile in tag {0,number,#}; message {1}
+
+### Details
+Needs Review
+
+* Type: ErrorMessage
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20TIFF_HUL_71&type=code)
+* Examples: Needs Review
+
+### Impact
+Needs review
+
+### Remediation
+Needs review
