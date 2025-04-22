@@ -493,3 +493,22 @@ The module is unable to process the unrecognized data.
 ### Remediation
 The file could be submitted to the project for investigation into supporting the unrecognized data.
 
+
+## WAVE-HUL-27
+
+### Message
+> Unrecognized BWF version: %s
+
+### Details
+JHOVE only supports Broadcast WAVE Versions 1 and 2. A higher version number has been detected so JHOVE will not be able to reliably parse the file.
+
+* Type: InfoMessage
+* Source location:[Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20WAVE_HUL_27&type=code)
+* Examples: Needed
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
+
