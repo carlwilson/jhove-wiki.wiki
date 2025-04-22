@@ -3721,3 +3721,219 @@ The second possibility is that the Developer Prefix information is not up-to-dat
 
 ### Remediation
 Update the Developer Prefix table in jHove
+
+## PDF-HUL-155
+
+### Message
+> Error parsing mandatory version number, PDF header too short: "{0}"
+
+### Details
+NEEDS REVIEW
+
+* Type: Error Message
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_155&type=code)
+* Examples: NEEDS REVIEW
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
+
+## PDF-HUL-156
+
+### Message
+> Extension can't be defined as an indirect reference
+
+### Details
+NEEDS REVIEW
+
+* Type: Error Message
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_156&type=code)
+* Examples: NEEDS REVIEW
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
+
+## PDF-HUL-157
+
+### Message
+> Unexpected exception {0}
+
+### Details
+NEEDS REVIEW
+
+* Type: Error Message
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_157&type=code)
+* Examples: NEEDS REVIEW
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
+
+## PDF-HUL-158
+
+### Message
+> Unexpected exception {0}
+
+### Details
+NEEDS REVIEW
+
+* Type: Error Message
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_158&type=code)
+* Examples: NEEDS REVIEW
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
+
+## PDF-HUL-159
+
+### Message
+> Image height and width are manditory properties
+
+### Details
+NEEDS REVIEW
+
+* Type: Error Message
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_159&type=code)
+* Examples: NEEDS REVIEW
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
+
+## PDF-HUL-160
+
+### Message
+> IO Exception reading PDF Header
+
+### Details
+NEEDS REVIEW
+
+* Type: Error Message
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_160&type=code)
+* Examples: NEEDS REVIEW
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
+
+## PDF-HUL-161
+
+### Message
+> PDF major version number should be 1.x or 2.x
+
+### Details
+NEEDS REVIEW
+
+* Type: Error Message
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_161&type=code)
+* Examples: NEEDS REVIEW
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
+
+## PDF-HUL-162
+
+### Message
+> Malformed PDF version number
+
+### Details
+NEEDS REVIEW
+
+* Type: Error Message
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_162&type=code)
+* Examples: NEEDS REVIEW
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
+
+## PDF-HUL-163
+
+### Message
+> IO Exception reading text stream
+
+### Details
+NEEDS REVIEW
+
+* Type: Error Message
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_163&type=code)
+* Examples: NEEDS REVIEW
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
+
+## PDF-HUL-164
+
+### Message
+> Unbalanced parentheses in text stream
+
+### Details
+NEEDS REVIEW
+
+* Type: Error Message
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_164&type=code)
+* Examples: NEEDS REVIEW
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
+
+## PDF-HUL-165
+
+### Message
+> Object number exceeds the number of objects reported in the trailer Size entry
+
+### Details
+NEEDS REVIEW
+
+* Type: Error Message
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_165&type=code)
+* Examples: NEEDS REVIEW
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
+
+## PDF-HUL-165-SUB
+
+### Message
+> Object number {0} + 1 is greater than trailer.Size {1}
+
+### Details
+NEEDS REVIEW
+
+* Type: Error Message
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_165_SUB&type=code)
+* Examples: NEEDS REVIEW
+
+### Impact
+NEEDS REVIEW
+
+### Remediation
+NEEDS REVIEW
