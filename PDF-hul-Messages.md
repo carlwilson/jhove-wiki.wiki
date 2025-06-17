@@ -50,7 +50,7 @@ Needs review
 ## PDF-HUL-3
 
 ### Message
-> An IOException was thrown reading destination array id: \<array object id>
+> An IOException was thrown reading destination array id: `<array object id>`
 
 ### Details
 An IOException occured when trying to read and parse the destination array object, this indicates either a discrete issue with the destination array or a more serious issue with the PDF structure that makes looking up and retrieving the destination array impossible.It's possible a system issue, particularly low disk space, could cause the exception.
@@ -1571,7 +1571,7 @@ Needs review
 ## PDF-HUL-65
 
 ### Message
-> Lexical error
+> Invalid character in hex string
 
 ### Details
 An invalid character was encountered when parsing the fractional part of a real numeric object.
@@ -2106,7 +2106,7 @@ Needs review
 ## PDF-HUL-87
 
 ### Message
-> File header gives version as ..., but catalog dictionary gives version as ...
+> File header gives version as `<header-version>`, but catalog dictionary gives version as `<catalog-version>`
 
 ### Details
 The PDF version specified in the header is different from the version specified in the document catalogue dictionary.
@@ -2276,7 +2276,7 @@ Needs review
 ## PDF-HUL-94
 
 ### Message
-> Unexpected exception ...
+> Unexpected exception `<exception-details>`
 
 ### Details
 Unexpected error while parsing the document information dictionary, most likely a missing (null) object or object of the wrong type encountered while resolving the dictionary object or processing its entries.
@@ -2376,7 +2376,7 @@ Example PDF we (@BL) have so far has turned out to be a bug in source code from 
 ## PDF-HUL-98
 
 ### Message
-> Variable message
+> Unexpected exception `<exception-details>`
 
 ### Details
 Unexpected error while parsing the document page tree.
@@ -2400,7 +2400,7 @@ Needs review
 ## PDF-HUL-99
 
 ### Message
-> Unexpected exception ...
+> Unexpected exception `<exception-details>`
 
 ### Details
 Unexpected error while parsing the document page label tree.
@@ -2472,7 +2472,7 @@ Needs review
 ## PDF-HUL-102
 
 ### Message
-> Unexpected exception ...
+> Unexpected exception `<exception-details>`
 
 ### Details
 Unexpected error while parsing a page objects external content streams. This is a single stream or an array of streams that is the value of the optional "Contents" key.
@@ -2496,7 +2496,7 @@ Needs review
 ## PDF-HUL-103
 
 ### Message
-> Unexpected exception ...
+> Unexpected exception `<exception-details>`
 
 ### Details
 Unexpected error while parsing and analysing images embedded in the PDF. This a a very general catch and might benefit from been more specific, with more errors and more descriptive messages.
@@ -2554,7 +2554,7 @@ Needs review
 ## PDF-HUL-105
 
 ### Message
-> Fonts exist, but are not displayed; ...
+> Fonts exist, but are not displayed; to display remove param value of f from the config file
 
 ### Details
 This is just a message to say that font information is available but not reported. The configuration needs to be changed to see the font information (See Remediation)
@@ -2738,7 +2738,7 @@ Needs review
 ## PDF-HUL-112
 
 ### Message
-> Page information is not displayed; ...
+> Page information is not displayed; to display remove param value of p from the config file
 
 ### Details
 This just informs the user that JHOVE has skipped storing and reporting the page level properties and that it can be re-enabled by config. If the parameter p is added in the configuration the Pages are ignored `<param>p</param>`
@@ -2815,7 +2815,7 @@ Needs review
 ## PDF-HUL-115
 
 ### Message
-> Annotations exist, but are not displayed; ...
+> Annotations exist, but are not displayed; to display remove param value of a from the config file
 
 ### Details
 This just informs the user that JHOVE has skipped storing and reporting the annotation level properties and that it can be re-enabled by config. This is not an error, but a configuration option. By adding: `<param>a</param>` to the configuration of JHOVE, the annotations are not displayed.
@@ -2996,7 +2996,7 @@ Needs review
 ## PDF-HUL-122
 
 ### Message
-> Variable message
+> General Exception: `<exception-details>`
 
 ### Details
 This needs review, it's a horrible cludge that eats and PDFExceptions thrown while processing destination objects and always sets the invalid flag. Seems dubious behaviour.
@@ -3237,7 +3237,7 @@ Needs review
 ## PDF-HUL-132
 
 ### Message
-> Outlines exist, but are not displayed; ...
+> Outlines exist, but are not displayed; to display remove param value of o from the config file
 
 ### Details
 This is just a message to say that outline information isn't been reported. It is information about the `[jHove configuration](http://jhove.openpreservation.org/modules/pdf/)`. If the parameter "o" is added the Document Outline will be suppressed: `<param>o</param>`.
@@ -3357,7 +3357,7 @@ No Remediation, is an InfoMessage about jHove functionality
 ## PDF-HUL-137
 
 ### Message
-> No PDF header
+> No PDF header found
 
 ### Details
 The PDF header could not be found within the file's first 1024 bytes. This can also appear when there are certain kinds of junk data before the header, even if the header exists within the first 1024 bytes.
@@ -3594,10 +3594,10 @@ Needs review
 ## PDF-HUL-148
 
 ### Message
-> PDF minor version number is greater than 7.
+> PDF minor version number is out of valid range.
 
 ### Details
-At the moment the latest version of PDF is version 1.7. The latest minor version is 7. It is defined in MAX_VALID_MAJOR_VERSION Constant.
+At the moment the latest version of PDF is version 2.0. The highest minor version is 7, for PDF 1.7. It is defined in MAX_VALID_MAJOR_VERSION Constant.
 
 * Type: ErrorMessage, Not Valid
 * Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_148&type=code)
@@ -3613,8 +3613,7 @@ Needs review
 ## PDF-HUL-149
 
 ### Message
-> Invalid indirect destination - referenced object '
-' cannot be found
+> Invalid indirect destination - referenced object `<object>` cannot be found
 
 ### Details
 The Destination was not found for an annotation that is referenced in the document
@@ -3760,7 +3759,7 @@ NEEDS REVIEW
 ## PDF-HUL-157
 
 ### Message
-> Unexpected exception {0}
+> Unexpected exception `<exception-details>`
 
 ### Details
 NEEDS REVIEW
@@ -3778,7 +3777,7 @@ NEEDS REVIEW
 ## PDF-HUL-158
 
 ### Message
-> Unexpected exception {0}
+> Unexpected exception `<exception-details>`
 
 ### Details
 NEEDS REVIEW
@@ -3796,7 +3795,7 @@ NEEDS REVIEW
 ## PDF-HUL-159
 
 ### Message
-> Image height and width are manditory properties
+> Image height and width are mandatory properties
 
 ### Details
 NEEDS REVIEW
@@ -3835,7 +3834,7 @@ NEEDS REVIEW
 > PDF major version number should be 1.x or 2.x
 
 ### Details
-NEEDS REVIEW
+The numbers 1 and 2 are the only legal values for PDF major version numbers which range as follows: 1.0 - 1.7 and 2.0.
 
 * Type: Error Message
 * Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_161&type=code)
@@ -3853,7 +3852,7 @@ NEEDS REVIEW
 > Malformed PDF version number
 
 ### Details
-NEEDS REVIEW
+Having found the beginning of the PDF header JHOVE uses a regex pattern to try to parse the version number. The pattern expects a digit followed by a period, then another digit, e.g. `(\d)\.(\d)`. This message indicates that the pattern wasn't found.
 
 * Type: Error Message
 * Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20PDF_HUL_162&type=code)
