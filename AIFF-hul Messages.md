@@ -8,7 +8,7 @@
 Needs review
 
 * Type: ErrorMessage
-* Source location: [AiffModule.java L259](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/AiffModule.java#L259)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20AIFF_HUL_1&type=code)
 * Examples: Needed
 
 ### Impact
@@ -27,7 +27,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [AiffModule.java L293](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/AiffModule.java#L293)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20AIFF_HUL_2&type=code)
 * Examples: Needed
 
 ### Impact
@@ -46,7 +46,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [AiffModule.java L298](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/AiffModule.java#L298)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20AIFF_HUL_3&type=code)
 * Examples: Needed
 
 ### Impact
@@ -65,7 +65,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [AiffModule.java L594](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/AiffModule.java#L594)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20AIFF_HUL_4&type=code)
 * Examples: Needed
 
 ### Impact
@@ -84,7 +84,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [AiffModule.java L751](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/AiffModule.java#L751)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20AIFF_HUL_5&type=code)
 * Examples: Needed
 
 ### Impact
@@ -103,7 +103,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [AudioRecChunk.java L53](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/aiff/AudioRecChunk.java#L53)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20AIFF_HUL_6&type=code)
 * Examples: Needed
 
 ### Impact
@@ -122,7 +122,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [CommonChunk.java L61](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/aiff/CommonChunk.java#L61)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20AIFF_HUL_7&type=code)
 * Examples: Needed
 
 ### Impact
@@ -130,7 +130,6 @@ Needs review
 
 ### Remediation
 Needs review
-
 
 ## AIFF-HUL-8
 
@@ -141,7 +140,25 @@ Needs review
 This will usually be raised when the number of bytes declared in the `FORM` chunk exceeds the actual number of bytes remaining in the file.
 
 * Type: ErrorMessage
-* [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20AIFF_HUL_8&type=code)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20AIFF_HUL_8&type=code)
+* Examples: Needed
+
+### Impact
+Needs review
+
+### Remediation
+Needs review
+
+## AIFF-HUL-9
+
+### Message
+> Ignored chunk type with ID: `<chunk-id>`
+
+### Details
+The chunky type with the ID report has been ignored while processing.
+
+* Type: ErrorMessage
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20AIFF_HUL_9&type=code)
 * Examples: Needed
 
 ### Impact
