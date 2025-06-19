@@ -8,7 +8,7 @@
 Needs review
 
 * Type: Needs review
-* Source location: [ParseHtml.java L112](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/ParseHtml.java#L112)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_1&type=code)
 * Examples: Needed
 
 ### Impact
@@ -27,7 +27,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [ParseHtml.java L83](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/ParseHtml.java#L83)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_2&type=code)
 * Examples: Needed
 
 ### Impact
@@ -46,7 +46,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [ParseHtml.java L188](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/ParseHtml.java#L188)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_3&type=code)
 * Examples: Needed
 
 ### Impact
@@ -65,7 +65,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [HtmlDocDesc.java L183](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/HtmlDocDesc.java#L183)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_4&type=code)
 * Examples: Needed
 
 ### Impact
@@ -84,7 +84,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [HtmlDocDesc.java L450](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/HtmlDocDesc.java#L450)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_5&type=code)
 * Examples: Needed
 
 ### Impact
@@ -103,7 +103,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [HtmlDocDesc.java L192](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/HtmlDocDesc.java#L192)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_6&type=code)
 * Examples: Needed
 
 ### Impact
@@ -122,7 +122,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [HtmlDocDesc.java L215](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/HtmlDocDesc.java#L215)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_7&type=code)
 * Examples: Needed
 
 ### Impact
@@ -141,7 +141,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [HtmlDocDesc.java L225](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/HtmlDocDesc.java#L225)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_8&type=code)
 * Examples: Needed
 
 ### Impact
@@ -160,7 +160,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [HtmlDocDesc.java L262](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/HtmlDocDesc.java#L262)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_9&type=code)
 * Examples: Needed
 
 ### Impact
@@ -179,7 +179,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [HtmlDocDesc.java L290](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/HtmlDocDesc.java#L290)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_10&type=code)
 * Examples: Needed
 
 ### Impact
@@ -198,7 +198,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [HtmlDocDesc.java L119](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/HtmlDocDesc.java#L119)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_11&type=code)
 * Examples: Needed
 
 ### Impact
@@ -217,7 +217,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [HtmlDocDesc.java L317](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/HtmlDocDesc.java#L317)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_12&type=code)
 * Examples: Needed
 
 ### Impact
@@ -236,7 +236,7 @@ Needs review
 Needs review
 
 * Type: ErrorMessage
-* Source location: [HtmlDocDesc.java L343](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/HtmlDocDesc.java#L343)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_13&type=code)
 * Examples: Needed
 
 ### Impact
@@ -249,13 +249,13 @@ Needs review
 ## HTML-HUL-14
 
 ### Message
-> Lexical error
+> Document has XML declaration but no DOCTYPE; probably XML rather than HTML
 
 ### Details
 Needs review
 
 * Type: Needs review
-* Source location: [TokenMgrError.java L97](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/html/TokenMgrError.java#L97)
+* Source location: [Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20HTML_HUL_14&type=code)
 * Examples: Needed
 
 ### Impact
