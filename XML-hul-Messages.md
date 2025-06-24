@@ -2,13 +2,13 @@
 ## XML-HUL-1
 
 ### Message
-> SaxParseException: ...
+> SaxParseException: `<exception-details>`
 
 ### Details
 Needs review
 
 * Type: InfoMessage
-* Source location: [XmlModuleHandler.java L400](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/xml/XmlModuleHandler.java#L400)
+* Source location:[Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20XML_HUL_1&type=code)
 * Examples: Needed
 
 ### Impact
@@ -27,7 +27,7 @@ Needs review
 JHOVE exceeded the maximum amount of error messages it is able to report and has ignored any subsequent error messages.
 
 * Type: InfoMessage
-* Source location: [XmlModuleHandler.java L414](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/xml/XmlModuleHandler.java#L414)
+* Source location:[Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20XML_HUL_2&type=code)
 * Examples: Needed
 
 ### Impact
@@ -40,13 +40,13 @@ Needs review
 ## XML-HUL-3
 
 ### Message
-> SaxParseException: ...
+> SaxParseException: `<exception-details>`
 
 ### Details
 Needs review
 
 * Type: ErrorMessage
-* Source location: [XmlModuleHandler.java L421](https://github.com/openpreserve/jhove/blob/release-1.14/jhove-modules/src/main/java/edu/harvard/hul/ois/jhove/module/xml/XmlModuleHandler.java#L421)
+* Source location:[Search Source](https://github.com/search?q=repo%3Aopenpreserve%2Fjhove%20XML_HUL_3&type=code)
 * Examples: Needed
 
 ### Impact
@@ -64,9 +64,11 @@ Needs review
 ### Details
 
 JHOVE could not determine the line end markers used by the file. JHOVE checks for three possibilities:
+
 * CF/LF carriage return and line feed combined
 * CR a singe carriage return
 * LF a single line feed
+
 If one of these can't be detected this message is returned.
 
 * Type: InfoMessage
